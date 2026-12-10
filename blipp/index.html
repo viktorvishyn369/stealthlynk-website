@@ -49,24 +49,29 @@
     <h1>Blipp</h1>
     <p class="sub">Your private, on-device voice AI for Solana&nbsp;Seeker.</p>
 
+    <a class="btn" id="storeBtn" href="solanadappstore://details?id=ai.blipp.solana">
+      Open in Solana dApp Store
+    </a>
+
     <p class="alt" id="fallback">
-      Blipp is coming soon to Google Play and the Solana dApp Store.<br>
+      On a Solana Seeker, the button above opens the store listing automatically.<br>
+      Other Android? Coming soon on Google Play.<br>
       iPhone or iPad? <a href="https://stealthlynk.io/#blipp">Vote to bring Blipp to the App Store</a>
     </p>
   </div>
 
 <script>
-  // Store listings are not public yet — the auto hand-off stays disabled
-  // until the release clears review. Re-enable by restoring the
-  // solanadappstore:// redirect below.
-  // window.addEventListener('load', function () {
-  //   var t = setTimeout(function () {
-  //     window.location.href = 'solanadappstore://details?id=ai.blipp.solana';
-  //   }, 350);
-  //   document.getElementById('storeBtn').addEventListener('click', function () {
-  //     clearTimeout(t);
-  //   });
-  // });
+  // Hand off to the Solana dApp Store when the scheme resolves (Seeker).
+  // Browsers keep the page visible when no handler exists, so the fallback
+  // text below stays useful on desktop / non-Seeker devices.
+  window.addEventListener('load', function () {
+    var t = setTimeout(function () {
+      window.location.href = 'solanadappstore://details?id=ai.blipp.solana';
+    }, 350);
+    document.getElementById('storeBtn').addEventListener('click', function () {
+      clearTimeout(t);
+    });
+  });
 </script>
 </body>
 </html>
