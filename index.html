@@ -554,57 +554,29 @@
         }
 
 
-        .sourcing-band {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 24px;
-            margin-bottom: 44px;
-            padding: 26px 30px;
-            background: linear-gradient(135deg, #f6f8fb 0%, #e6ecf5 100%);
-            border-radius: 14px;
+
+        .sourcing-strip {
+            border-top: 1px solid var(--border-color);
+            padding: 18px 0 20px;
+            margin-bottom: 8px;
+        }
+
+        .sourcing-strip span {
+            color: var(--text-muted);
+            font-size: 0.82rem;
+        }
+
+        .sourcing-strip a {
+            color: var(--text-secondary);
             text-decoration: none;
-            transition: transform 0.2s, box-shadow 0.2s;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1px;
+            transition: color 0.2s, border-color 0.2s;
         }
 
-        .sourcing-band:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4);
-        }
-
-        .sb-eyebrow {
-            font-size: 0.72rem;
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-            color: #64748b;
-            font-weight: 700;
-        }
-
-        .sb-title {
-            display: block;
-            font-size: 1.3rem;
-            font-weight: 800;
-            color: #0f172a;
-            margin: 5px 0 7px;
-        }
-
-        .sb-desc {
-            display: block;
-            font-size: 0.88rem;
-            line-height: 1.55;
-            color: #475569;
-            max-width: 580px;
-        }
-
-        .sb-cta {
-            flex-shrink: 0;
-            font-weight: 700;
-            font-size: 0.95rem;
-            background: #0f172a;
-            color: #ffffff;
-            padding: 13px 24px;
-            border-radius: 10px;
-            white-space: nowrap;
+        .sourcing-strip a:hover {
+            color: var(--text-primary);
+            border-color: var(--text-secondary);
         }
         .footer-bottom {
             border-top: 1px solid var(--border-color);
@@ -698,11 +670,6 @@
                 gap: 26px;
             }
 
-            .sourcing-band {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 16px;
-            }
 
             .footer-bottom {
                 flex-direction: column;
@@ -1634,15 +1601,6 @@
         </section>
 
         <footer>
-            <a class="sourcing-band" href="/sourcing/" aria-label="StealthLynk Sourcing — B2B trade division">
-                <div>
-                    <span class="sb-eyebrow">Separate Division · B2B Trade</span>
-                    <span class="sb-title">StealthLynk Sourcing</span>
-                    <span class="sb-desc">Custom-branded product kits, factory-direct from verified Zhejiang manufacturers — sourcing, private label, QC and freight for Western wholesale buyers.</span>
-                </div>
-                <span class="sb-cta">Enter trade division →</span>
-            </a>
-
             <div class="footer-grid">
                 <div class="footer-brand">
                     <div class="footer-logo"><img src="/images/logo_site.png" alt="StealthLynk logo"> StealthLynk</div>
@@ -1684,6 +1642,9 @@
                     <a href="/photolynk/terms.html">PhotoLynk Terms</a>
                     <a href="/photolynk/privacy-policy.html">PhotoLynk Privacy</a>
                 </nav>
+            </div>
+            <div class="sourcing-strip">
+                <span>Separate division — <a href="/sourcing/">StealthLynk Sourcing · B2B product sourcing &amp; trade</a></span>
             </div>
             <div class="footer-bottom">
                 <p class="footer-address">© <span id="footer-year">2026</span> StealthLynk LLC · Wyoming, USA</p>
