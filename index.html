@@ -553,6 +553,59 @@
             color: var(--text-primary);
         }
 
+
+        .sourcing-band {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            margin-bottom: 44px;
+            padding: 26px 30px;
+            background: linear-gradient(135deg, #f6f8fb 0%, #e6ecf5 100%);
+            border-radius: 14px;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .sourcing-band:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4);
+        }
+
+        .sb-eyebrow {
+            font-size: 0.72rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #64748b;
+            font-weight: 700;
+        }
+
+        .sb-title {
+            display: block;
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin: 5px 0 7px;
+        }
+
+        .sb-desc {
+            display: block;
+            font-size: 0.88rem;
+            line-height: 1.55;
+            color: #475569;
+            max-width: 580px;
+        }
+
+        .sb-cta {
+            flex-shrink: 0;
+            font-weight: 700;
+            font-size: 0.95rem;
+            background: #0f172a;
+            color: #ffffff;
+            padding: 13px 24px;
+            border-radius: 10px;
+            white-space: nowrap;
+        }
         .footer-bottom {
             border-top: 1px solid var(--border-color);
             padding-top: 20px;
@@ -643,6 +696,12 @@
             .footer-grid {
                 grid-template-columns: 1fr;
                 gap: 26px;
+            }
+
+            .sourcing-band {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 16px;
             }
 
             .footer-bottom {
@@ -1103,7 +1162,6 @@
                     <a href="#products">Products</a>
                     <a href="#principles">Principles</a>
                     <a href="#status">Status</a>
-                    <a href="/sourcing/">Sourcing</a>
                 </nav>
             </div>
             <div class="eyebrow">Secure software company · Privacy-first products</div>
@@ -1576,6 +1634,15 @@
         </section>
 
         <footer>
+            <a class="sourcing-band" href="/sourcing/" aria-label="StealthLynk Sourcing — B2B trade division">
+                <div>
+                    <span class="sb-eyebrow">Separate Division · B2B Trade</span>
+                    <span class="sb-title">StealthLynk Sourcing</span>
+                    <span class="sb-desc">Custom-branded product kits, factory-direct from verified Zhejiang manufacturers — sourcing, private label, QC and freight for Western wholesale buyers.</span>
+                </div>
+                <span class="sb-cta">Enter trade division →</span>
+            </a>
+
             <div class="footer-grid">
                 <div class="footer-brand">
                     <div class="footer-logo"><img src="/images/logo_site.png" alt="StealthLynk logo"> StealthLynk</div>
@@ -1602,7 +1669,6 @@
                     <a href="#products">Products</a>
                     <a href="#principles">Principles</a>
                     <a href="#status">Status</a>
-                    <a href="/sourcing/">Sourcing — B2B Trade</a>
                     <a href="https://github.com/viktorvishyn369" target="_blank" rel="noopener noreferrer">Open Source</a>
                 </nav>
                 <nav class="footer-col" aria-label="Legal">
