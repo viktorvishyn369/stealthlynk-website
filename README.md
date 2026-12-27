@@ -1,18 +1,16 @@
 # StealthLynk LLC Website
 
-Company site for StealthLynk LLC — a hub "visit card" routing to two divisions:
-**StealthLynk Apps** (software) and **StealthLynk Sourcing** (B2B trade).
+Company site for StealthLynk LLC — full software showcase at `/` plus the
+**StealthLynk Sourcing** B2B trade branch at `/sourcing/`.
 
 ## Structure
 
 ```
-├── index.html                     # Parent hub — executive visit card, two division cards
+├── index.html                     # Root — full software showcase (all products)
+├── apps/index.html                # Same showcase under /apps/ (canonical → /)
 ├── blipp/                         # Blipp Solana dApp Store redirect (frozen — do not move)
 ├── legal/index.html               # Terms of Use · Privacy Notice · Trade Terms (#terms/#privacy/#trade)
-├── images/                        # Hub assets (background, illustrations)
-├── apps/
-│   ├── index.html                 # Software division page (self-contained)
-│   └── assets/img/                # Apps branch images (copy of hub images)
+├── images/                        # Site assets (background, product logos)
 └── sourcing/
     ├── index.html                 # StealthLynk Sourcing landing (light B2B design)
     ├── assets/
@@ -56,10 +54,20 @@ clause, bump the version/date, and redeploy. Footer links site-wide point at
 
 ## Subdomain-ready
 
-Each branch is a portable document root — all internal links inside `apps/` and
-`sourcing/` are relative. To serve `apps.stealthlynk.io` / `sourcing.stealthlynk.io`,
-point each subdomain's docroot at the matching directory and update the two card
-links in `index.html` to the absolute subdomain URLs.
+The `sourcing/` branch is a portable document root — all its internal links are
+relative. To serve `sourcing.stealthlynk.io`, point the subdomain's docroot at
+`sourcing/` and fix its canonical/og URLs.
+
+## Backup — restore the hub layout
+
+The previous design (minimal hub visit card at `/` with two routing cards,
+software showcase at `/apps/`) is preserved as git tag **`hub-design`** in both
+this repo and the `Server` repo (`server/public/`). To bring it back:
+
+```bash
+git checkout hub-design -- index.html
+# then sync to Server/server/public/ and deploy as below
+```
 
 ## Deployment
 
